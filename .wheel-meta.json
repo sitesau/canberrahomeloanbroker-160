@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1043,
+  "structure": "umbrella",
+  "slug": "canberrahomeloanbroker-160",
+  "project": "mortgage-broker-canberra-first-home-12305a222670266174d00306c1d",
+  "parent_t1_ref": "canberrahomeloanbroker-016",
+  "node_role": "buffer",
+  "money_target": "canberrahomeloanbroker.com.au",
+  "primary_kw": "mortgage broker canberra first home",
+  "intended_url": "https://sites-e470-2.web.app/mortgage-broker-canberra-first-home-12305a222670266174d00306c1d/",
+  "tier": "T2",
+  "writeback_nonce": "443ba5aaaaa971d7",
+  "links": [
+    {
+      "target_url": "https://s3.ap-southeast-2.amazonaws.com/canberrahomeloanbroker-016/mortgage-broker-canberra.html",
+      "anchor": "the mortgage broker canberra overview",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
